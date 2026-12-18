@@ -31,7 +31,8 @@
         so as long as you're fine with it im chill. i use tonetags alot because id rather be careful <br>
         so i hope that doesnt bother you or ruin the joke. im really friendly i genuinely dont <br>
         bite at all please dont feel shy to befriend me, i really love showing care towards people. (: </p>
-     <img src="https://i.postimg.cc/y89ZK8zn/Untitled177-20261217214543.png" align="center" width="450" style="margin-right: 30px;">
+     <img src="https://i.postimg.cc/y89ZK8zn/Untitled177-20261217214543.png" align="center" width="450" style="margin-right: 30px;"> <br>
+        my washed up grade 9 fixer <a href="https://www.patreon.com/profile/creators?u=196175858">♡</a> <br>
      <img src="https://i.postimg.cc/43hyVJ5j/Untitled178-20261217223142.png" >
   </details>
 </div>
