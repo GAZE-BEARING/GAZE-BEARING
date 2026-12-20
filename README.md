@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/𖹭-786899">
     <a href="https://chainofothers.atabook.org/"><img src="https://img.shields.io/badge/𖹭_atabook-786899"></a>
     <a href="https://chains0f0thers.straw.page/"><img src="https://img.shields.io/badge/𖹭_strawpage-786899"></a>
-    <a href="https://en.pronouns.page/@chains0fothers"><img src="https://img.shields.io/badge/𖹭_pronouns-786899"></a>
+    <a href="https://en.pronouns.page/@the-gaze-bearing"><img src="https://img.shields.io/badge/𖹭_pronouns-786899"></a>
     <img src="https://img.shields.io/badge/𖹭-786899">
   </p>
 
