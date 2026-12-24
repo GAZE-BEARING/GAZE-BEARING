@@ -24,7 +24,7 @@
 <div align="center">
   <img width="300" src="https://i.postimg.cc/gjbL79nC/Lobotomy-Corporation-Sephira-007.png" /><br>
   <details>
-     <summary> ✦ brief info </summary>
+     <summary> ✦ click for brief info </summary>
      <img src="https://i.postimg.cc/nzBsbH93/Untitled178-20261217223037.png" >
      <p> i usually go by lin but you may call me whatever. im vietnamese, adult (college hell), <br>
         taken, any pronouns are fine. i fictionkin but i honestly dont really care about doubles <br>
